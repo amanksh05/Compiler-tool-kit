@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*jsx Value": " javascriptreact",
+        "iosfwd": "cpp",
+        "iostream": "cpp"
+    }
+}
